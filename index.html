@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="Bookmark" type="image/x-icon" href="./image/favicon.ico" />
+    <link rel="icon" type="image/x-icon" href="./image/favicon.ico" />
+    <link rel="shortcut icon" type="image/x-icon" href="./image/favicon.ico" />
+    <title>陶芝芝Oliviaの歌单</title>
+    <link rel="stylesheet" href="./歌单适配.css">
+    <script type="text/javascript">
+        (function (c, l, a, r, i, t, y) {
+            c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
+            t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+            y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+        })(window, document, "clarity", "script", "ks9zv8hcql");
+    </script>
+    <script src="./歌单.js"></script>
+</head>
+
+<body>
+    <!-- <div class="loading-animations" id="loading-warp">
+        <div class="drop"></div>
+        <div class="drop"></div>
+        <div class="drop"></div>
+        <div class="collection"></div>
+    </div> -->
+    <div class="container">
+        <div id="dateShow">源时：2023-12-27 09:35:33</div>
+        <video autoplay loop muted playsinline>
+            <source src="./image/背景.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="search">
+            <input id="search" type="text" placeholder="搜索">
+        </div>
+        <div class="page_head">
+            <img id="mask" src="./image/1.png" alt="头像">
+            <h1>陶芝芝Olivia</h1>
+            <h3>bilibili</h3>
+            <span style="margin: 0 auto;"><a href="https://space.bilibili.com/3493131450321632" target="_blank"
+                    rel="noopener noreferrer">主&nbsp;&nbsp;页</a><a href="https://live.bilibili.com/27233876"
+                    target="_blank" rel="noopener noreferrer">直播间</a></span>
+        </div>
+        <div class="page_menu">
+            <h3 onclick="txt = txt_name;txt1 = txt_author;txt2 = txt_geqie;txt3 = txt_tougao;song(0);resetActived(0)">
+                复位搜索</h3>
+            <ul id="menu_ul">
+                <li onclick="switchSongLength(1)">查看字数为1的歌曲</li>
+                <li onclick="switchSongLength(2)">查看字数为2的歌曲</li>
+                <li onclick="switchSongLength(3)">查看字数为3的歌曲</li>
+                <li onclick="switchSongLength(4)">查看字数为4的歌曲</li>
+                <li onclick="switchSongLength(5)">查看字数为5以上的歌曲</li>
+                <li onclick="switchSongLength(0)">查看英文的歌曲</li>
+            </ul>
+        </div>
+        <div class="page_content">
+            <table>
+                <thead>
+                    <tr>
+                        <th id="fongName">歌名</th>
+                        <th>歌手</th>
+                        <th>付费</th>
+                        <th id="fongSrc">歌切&frasl;投稿</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="song"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="page">
+            <a class="number active" href="javascript:void(0)">1</a>
+            <!---->
+            <a id="left" class="hidden none" href="javascript:void(0)">&nbsp;</a>
+            <a class="number" href="javascript:void(0)">2</a>
+            <a class="number" href="javascript:void(0)">3</a>
+            <a class="number" href="javascript:void(0)">4</a>
+            <a class="number" href="javascript:void(0)">5</a>
+            <a class="number" href="javascript:void(0)">6</a>
+            <a class="number" href="javascript:void(0)">7</a>
+            <a class="number" href="javascript:void(0)">8</a>
+            <a class="number" href="javascript:void(0)">9</a>
+            <a class="number" href="javascript:void(0)">10</a>
+            <a class="number" href="javascript:void(0)">11</a>
+            <a class="number hidden" href="javascript:void(0)">12</a>
+            <a class="number hidden" href="javascript:void(0)">13</a>
+            <a class="number hidden" href="javascript:void(0)">14</a>
+            <a class="number hidden" href="javascript:void(0)">15</a>
+            <a class="number hidden" href="javascript:void(0)">16</a>
+            <a class="number hidden" href="javascript:void(0)">17</a>
+            <a class="number hidden" href="javascript:void(0)">18</a>
+            <a class="number hidden" href="javascript:void(0)">19</a>
+            <a class="number hidden" href="javascript:void(0)">20</a>
+            <a class="number hidden" href="javascript:void(0)">21</a>
+            <a class="number hidden" href="javascript:void(0)">22</a>
+            <a class="number hidden" href="javascript:void(0)">23</a>
+            <a class="number hidden" href="javascript:void(0)">24</a>
+            <a class="number hidden" href="javascript:void(0)">25</a>
+            <a class="number hidden" href="javascript:void(0)">26</a>
+            <a class="number hidden" href="javascript:void(0)">27</a>
+            <a class="number hidden" href="javascript:void(0)">28</a>
+            <a class="number hidden" href="javascript:void(0)">29</a>
+            <a class="number hidden" href="javascript:void(0)">30</a>
+            <a class="number hidden" href="javascript:void(0)">31</a>
+            <a class="number hidden" href="javascript:void(0)">32</a>
+            <a id="right" class="none" href="javascript:void(0)">&nbsp;</a>
+            <!---->
+            <a class="number" href="javascript:void(0)">33</a>
+            <span class="page_search">前往
+                <div class="page_right">
+                    <input type="number" autocomplete="off" min="1" max="33" class="input_inner" placeholder="1~33"
+                        value="1">
+                </div>
+                页
+            </span>
+            <input type="number" autocomplete="off" min="1" max="33" class="input_inner input_inner_moble"
+                placeholder="1~33" value="1">
+        </div>
+        <div class="page_bottom">
+            <a target="_blank" rel="noopener noreferrer" href="http://taozhizhi.com/">陶芝芝Oliviaの歌单</a>&nbsp;|
+            <a target="_blank" rel="noopener noreferrer"
+                href="https://space.bilibili.com/3546598592219553/">StarBot推送姬8号
+            </a>
+            <a target="_blank" rel="noopener noreferrer" href="https://space.bilibili.com/471051056/">疾风骤の凉雨</a>&nbsp;|
+            <a target="_blank" rel="noopener noreferrer" href="https://beian.miit.gov.cn">陇ICP备2023005394号-1</a>
+        </div>
+    </div>
+    <script>
+        // //加载动画部分
+        // window.addEventListener('load', function () {
+        //     let loader = document.getElementById("loading-warp");
+        //     setTimeout(() => {
+        //         loader.className = 'loading-animations loading-animations-out';
+        //     }, 2000);
+        //     setTimeout(() => {
+        //         loader.style.display = 'none';
+        //     }, 3000);
+        // });
+
+        // 禁用右键菜单
+        document.addEventListener('contextmenu', function (e) {
+            e.preventDefault();
+        });
+        // 阻止文字选中
+        document.addEventListener('selectstart', function (e) {
+            e.preventDefault();
+        });
+
+        //导入数据部分
+        var tbody = document.querySelector("tbody");
+        var n = 0; //选中的页码值-1
+        var txt = txt_name;//第一列的值
+        var txt1 = txt_author;//第二列的值
+        var txt2 = txt_geqie;//第四列的href
+        var txt3 = txt_tougao;//第四列的href
+        var n_Max = Math.ceil(txt.length / 16);//最大页码
+        //设置歌曲函数将导入数据导入表格
+        function song(n) {
+            for (let x = 0; x < 16; x++) {
+                let tr = tbody.rows[x];
+                //判断第一列表格数据是否是空值
+                if (txt[16 * n + x] === undefined) {
+                    tr.style.opacity = 0;
+                    tr.style.cursor = 'default';
+                } else {
+                    tr.style.opacity = 1;
+                    tr.style.cursor = 'auto';
+                    tr.cells[0].innerHTML = txt[16 * n + x];//输入或更新第一列表格数据
+                }
+                tr.cells[1].innerHTML = '';//恢复第二列表格为默认状态
+                tr.cells[1].innerHTML = `<span>` + txt1[16 * n + x] + `</span>`;//输入或更新第二列表格数据
+
+                tr.cells[2].innerHTML = '';//恢复第三列表格为默认状态
+                //更新第三列表格的数据
+
+                var img1 = document.createElement('img');
+                img1.src = './image/captain.webp';
+                img1.style.maxWidth = '32px';
+                var span = document.createElement('span');
+                span.innerHTML = '/';
+                span.style.fontSize = '25px';
+                var img2 = document.createElement('img');
+                img2.src = './image/14dafbf217618f0931c08897e0b3eefc00d0da22.png';
+                img2.style.maxWidth = '32px';
+                tr.cells[2].appendChild(img1);
+                tr.cells[2].appendChild(span);
+                tr.cells[2].appendChild(img2);
+
+                tr.cells[3].innerHTML = '';//恢复第四列表格为默认状态
+                //更新第四列表格的数据
+                var a1 = document.createElement('a');
+                a1.href = 'https://www.bilibili.com/video/' + txt2[16 * n + x];
+                a1.target = '_blank';
+                var img3 = document.createElement('img');
+                img3.src = './image/geqie.png';
+                img3.style.maxWidth = '32px';
+                var a2 = document.createElement('a');
+                a2.href = 'https://www.bilibili.com/video/' + txt3[16 * n + x];
+                a2.target = '_blank';
+                var img4 = document.createElement('img');
+                img4.src = './image/tougao.png';
+                img4.style.maxWidth = '32px';
+                tr.cells[3].appendChild(a1);
+                a1.appendChild(img3);
+                tr.cells[3].appendChild(a2);
+                a2.appendChild(img4);
+                //判断第四列表格数据是否是空值
+                if (!txt2[16 * n + x]) {
+                    a1.remove();
+                }
+                if (!txt3[16 * n + x]) {
+                    a2.remove();
+                }
+            }
+        }
+
+        song(0);//运行歌曲函数
+
+        // 分页效果部分
+        var numbers = document.querySelectorAll(".page a.number");
+        var left = document.getElementById("left");
+        var right = document.getElementById("right");
+        numbers.forEach((number, index) => {
+            number.addEventListener("click", () => {
+                n = index;
+                resetActived(n);
+            });
+        });
+        function resetActived(n) {
+            n_Max = Math.ceil(txt.length / 16);
+            // 移除所有元素的active类
+            numbers.forEach((number) => {
+                number.classList.remove("active");
+            });
+            // 为被点击的元素添加active类
+            numbers[n].classList.add("active");
+            //条件选择所有元素的hidden类添加和移除
+            switch (true) {
+                case (n_Max < 13):
+                    numbers.forEach((number, i) => {
+                        if (i > n_Max - 1) {
+                            number.classList.add("hidden");
+                        } else {
+                            number.classList.remove("hidden");
+                        }
+                    });
+                    left.classList.toggle("hidden", true);
+                    right.classList.toggle("hidden", true);
+                    break;
+                case (n < 6 && n_Max > 12):
+                    numbers.forEach((number, i) => {
+                        if (i > 10 && i != n_Max - 1) {
+                            number.classList.add("hidden");
+                        } else {
+                            number.classList.remove("hidden");
+                        }
+                    });
+                    left.classList.toggle("hidden", true);
+                    if (n_Max < 12) {
+                        right.classList.toggle("hidden", true);
+                    } else {
+                        right.classList.toggle("hidden", false);
+                    }
+                    break;
+                case (n >= n_Max - 6):
+                    numbers.forEach((number, i) => {
+                        if (i < n_Max - 11 && i != 0) {
+                            number.classList.add("hidden");
+                        } else {
+                            number.classList.remove("hidden");
+                        }
+                    });
+                    right.classList.toggle("hidden", true);
+                    if (n_Max < 12) {
+                        left.classList.toggle("hidden", true);
+                    } else {
+                        left.classList.toggle("hidden", false);
+                    }
+                    break;
+                default:
+                    // 遍历所有元素，检查索引差距
+                    numbers.forEach((number, i) => {
+                        if (Math.abs(n - i) > 4 && i != 0 && i != n_Max - 1) {
+                            number.classList.add("hidden");
+                        } else {
+                            number.classList.remove("hidden");
+                        }
+                    });
+                    left.classList.toggle("hidden", false);
+                    right.classList.toggle("hidden", false);
+                    break;
+            }
+            song(n);
+            input_inner.value = n + 1;
+            return n
+        }
+
+        left.addEventListener("mousemove", () => {
+            left.classList.toggle("hover", true);
+            left.classList.toggle("none", false);
+        });
+        left.addEventListener("mouseout", () => {
+            left.classList.toggle("hover", false);
+            left.classList.toggle("none", true);
+        });
+        right.addEventListener("mousemove", () => {
+            right.classList.toggle("hover", true);
+            right.classList.toggle("none", false);
+        });
+        right.addEventListener("mouseout", () => {
+            right.classList.toggle("hover", false);
+            right.classList.toggle("none", true);
+        });
+
+        //翻页部分
+        left.addEventListener("click", () => {//左翻页
+            n--;
+            numbers[n].classList.add("active");
+            numbers[n + 1].classList.remove("active");
+            resetActived(n);
+            song(n);
+        });
+        right.addEventListener("click", () => {//右翻页
+            n++;
+            numbers[n].classList.add("active");
+            numbers[n - 1].classList.remove("active");
+            resetActived(n);
+            song(n);
+        });
+
+        //搜索栏部分
+        var ul = document.getElementById("menu_ul");
+        var lis = ul.getElementsByTagName("li");
+        function switchSongLength(num) {
+            txt = [];//清空数组
+            txt1 = [];//清空数组
+            txt2 = [];//清空数组
+            txt3 = [];//清空数组
+            var temp = '';//被筛选的txt_name的索引值数组
+            switch (num) {
+                case 0:
+                    temp = txt_name.filter((item) => /[a-zA-Z]+/.test(item)).map((item) => txt_name.indexOf(item));
+                    break;
+                case 5:
+                    temp = txt_name.filter((item) => item.length >= num).map((item) => txt_name.indexOf(item));
+                    break;
+                default:
+                    temp = txt_name.filter((item) => item.length == num).map((item) => txt_name.indexOf(item));
+                    break;
+            }
+            for (var i of temp) {
+                txt[txt.length] = txt_name[i];
+                txt1[txt1.length] = txt_author[i];
+                txt2[txt2.length] = txt_geqie[i];
+                txt3[txt3.length] = txt_tougao[i];
+            }
+            n = 0;
+            resetActived(n);
+            song(n);
+        }
+        var input_inner = document.getElementsByClassName("input_inner");
+        input_inner[0].addEventListener('change', inputInnerChange);
+        input_inner[1].addEventListener('change', inputInnerChange);
+        function inputInnerChange(e) {
+            if (!e.target.value || e.target.value < e.target.min) {
+                e.target.value = 1;
+            } else if (e.target.value > n_Max) {
+                e.target.value = n_Max;
+            }
+            n = e.target.value - 1;
+            resetActived(n);
+            song(n);
+        }
+
+        //点击复制功能部分
+        let beforeX, beforeY, afterX, afterY;
+        //监控拖拽鼠标前后的位置
+        tbody.addEventListener('mousedown', e => {
+            [beforeX, beforeY] = [e.offsetX, e.offsetY];
+        });
+        tbody.addEventListener('mouseup', e => {
+            [afterX, afterY] = [e.offsetX, e.offsetY];
+        });
+
+        tbody.addEventListener("click", function (ev) {
+            if (beforeX === afterX && beforeY === afterY) {//判断是否是click事件
+                if (ev.target.localName == 'td') {
+                    var tr_target = ev.target.parentNode;
+                } else {
+                    var tr_target = ev.target.parentNode.parentNode;
+                    console.log(tr_target.localName);
+                    console.log(ev.target.innerHTML);
+                }
+                if (tr_target.style.opacity == '1') {//判断父元素tr是否不透明
+                    var copy_text = tr_target.firstElementChild.innerHTML;
+                    copyToClipboard(copy_text);
+                    arlertDiv(copy_text)
+                }
+            }
+        })
+
+        function copyToClipboard(copy_text) {
+            // navigator clipboard 需要https等安全上下文
+            if (navigator.clipboard && window.isSecureContext) {
+                // navigator clipboard 向剪贴板写文本
+                copyToClipboard = (copy_text) => {
+                    return navigator.clipboard.writeText('点歌 ' + copy_text);
+                };
+            } else {
+                copyToClipboard = (copy_text) => {
+                    // 创建text area
+                    let textArea = document.createElement("textarea");
+                    textArea.value = '点歌 ' + copy_text;
+                    // 使text area不在viewport，同时设置不可见
+                    textArea.style.position = "fixed";
+                    textArea.style.opacity = 0;
+                    textArea.style.left = "-999999px";
+                    textArea.style.top = "-999999px";
+                    document.body.appendChild(textArea);
+                    textArea.focus();
+                    textArea.select();
+                    return new Promise((res, rej) => {
+                        // 执行复制命令并移除文本框
+                        document.execCommand('copy') ? res() : rej();
+                        textArea.remove();
+                    });
+                }
+            }
+        }
+        function arlertDiv(copy_text) {
+            let arlertDiv = document.createElement('div');
+            arlertDiv.classList.add('arlertDiv');
+            document.body.appendChild(arlertDiv);
+            arlertDiv.innerText = '歌曲《' + copy_text + '》复制成功，快去直播间点歌吧~';
+            var timer = setTimeout(function () {
+                document.body.removeChild(arlertDiv);
+            }, 5000);
+            arlertDiv.addEventListener("mouseover", function () {
+                clearTimeout(timer);
+                arlertDiv.style.animationPlayState = 'paused';
+            })
+            arlertDiv.addEventListener("mouseout", function () {
+                setTimeout(function () {
+                    document.body.removeChild(arlertDiv);
+                }, 3000);
+            })
+        }
+
+        //顶部搜索栏部分
+        var search = document.getElementById('search');
+        search.addEventListener('compositionstart', (e) => e.target.composing = true);
+
+        search.addEventListener('input', function (e) {
+            // 避免输入拼音的时候触发该事件
+            if (e.target.composing) {
+                return
+            }
+            txt = [];
+            txt1 = [];
+            txt2 = [];
+            txt3 = [];
+            function isChinese(temp) {
+                var re = /[^\u4E00-\u9FA5]/;
+                if (re.test(temp)) return false;
+                return true;
+            }
+            var targetValue = '';//重置获取的输入框值
+            if (isChinese(search.value)) {//判断输入框值是中文
+                for (var i = 0; i < search.value.length; i++) {
+                    targetValue = targetValue + "\\u" + search.value.charCodeAt(i).toString(16);//转换成unicode编码
+                }
+            } else {
+                targetValue = search.value;//判断输入框值不是中文
+            }
+
+            var Reg = new RegExp("[" + targetValue + "]{" + search.value.length + "}", "gi");//正则表达式通式
+            var index_txt = [];//索引值集合
+            function myfunction(item, index) {
+                if (Reg.test(item)) {
+                    index_txt[index_txt.length] = index;
+                }
+            }
+            if (targetValue) {
+                txt_name = txt_string_name.replace(Reg, (targetValue) => `<em class="keyword">${targetValue}</em>`
+                ).split('|');
+                txt_author = txt_string_author.replace(Reg, function (targetValue) {
+                    return `<em class="keyword">${targetValue}</em>`;
+                }).split('|');
+            } else {
+                txt_name = txt_string_name.split('|');
+                txt_author = txt_string_author.split('|');
+            }
+            txt_name.filter(myfunction);
+            var txt_name_index = index_txt;
+            txt_author.filter(myfunction);
+            var txt_author_index = index_txt;
+
+            let temp = Array.from(new Set([...txt_name_index, ...txt_author_index]));//合并返回两组索引值
+            for (var i of temp) {
+                txt[txt.length] = txt_name[i];
+                txt1[txt1.length] = txt_author[i];
+                txt2[txt2.length] = txt_geqie[i];
+                txt3[txt3.length] = txt_tougao[i];
+            }
+            n = 0;
+            resetActived(n);
+            song(n);
+        });
+
+        search.addEventListener('compositionend', function (e) {
+            e.target.composing = false;
+            // 输入完成后触发input事件
+            trigger(e.target, 'input');
+        });
+        function trigger(el, type) {
+            let e = document.createEvent('HTMLEvents')
+            e.initEvent(type, true, false)
+            el.dispatchEvent(e)
+        }
+
+        //表情包雨
+        function rain() {
+            let eMemes = document.createElement('div');
+            eMemes.classList.add('Memesdrop');
+            document.body.appendChild(eMemes);
+
+            let left = Math.floor(Math.random() * 50);
+            let rotate = Math.floor(Math.random() * 180);
+            let duration = Math.random() * 0.5;
+            let eMemesIndex = Math.floor(Math.random() * 70 + 1);
+            if (eMemesIndex > 66) {
+                eMemes.style.background = "url(./Memes/陶芝芝表情包" + eMemesIndex + ".gif)";
+            } else {
+                eMemes.style.background = "url(./Memes/陶芝芝表情包" + eMemesIndex + ".png)";
+            }
+
+
+            eMemes.style.backgroundSize = "cover";
+            eMemes.style.left = (20 + left) + 'vw';
+            eMemes.style.rotate = (rotate - 90) + 'deg';
+            eMemes.style.animationDuration = 3 + duration + 's';
+
+            setTimeout(() => {
+                document.body.removeChild(eMemes);
+            }, 5000);
+        }
+        window.addEventListener('load', () => {
+            setInterval(() => {
+                rain();
+            }, 1000);
+        });
+
+        //显示开创至今存续时长
+        var dateShow = document.getElementById("dateShow");
+        function countDown(time) {
+            var nowTime = +new Date();
+            var inputTime = +new Date(time);
+            var times = Math.floor((nowTime - inputTime) / 1000);
+
+            var d = parseInt(times / 60 / 60 / 24);
+            var h = parseInt(times / 60 / 60 % 24);
+            var m = parseInt(times / 60 % 60);
+            var s = parseInt(times % 60);
+            function beautifyNumber(n) {
+                if (n < 10) {
+                    return n = `<span  style="color: rgb(255, 0, 0);">` + '0' + n + `</span>`;
+                }
+                else if (n < 20) {
+                    return n = `<span style="color: orange;">` + n + `</span>`;
+                }
+                else if (n < 30) {
+                    return n = `<span style="color: yellow;">` + n + `</span>`;
+                }
+                else if (n < 40) {
+                    return n = `<span style="color: rgb(0, 255, 0);">` + n + `</span>`;
+                }
+                else if (n < 50) {
+                    return n = `<span style="color: deepskyblue;">` + n + `</span>`;
+                }
+                else if (n < 60) {
+                    return n = `<span style="color: mediumpurple;">` + n + `</span>`;
+                }
+                else if (n >= 60) {
+                    return n = `<span style="color: rgb(224, 26, 102);">` + n + `</span>`;
+                }
+            }
+            return beautifyNumber(d) + '天' + beautifyNumber(h) + '时' + beautifyNumber(m) + '分' + beautifyNumber(s) + '秒';
+            // console.log(beautifyNumber(d) + '天' + beautifyNumber(h) + '时' + beautifyNumber(m) + '分' + beautifyNumber(s) + '秒');
+        }
+        setInterval(() => dateShow.innerHTML = "已运作：" + countDown('2023-12-27 09:35:33'), 1000);//每1s更新一次时间
+
+        // 鼠标移动特效
+        (function () {
+            var colors = ["#d61c59", "#e7d84b", "#1bb798"];
+            var characters = ["♩", "♪", "♫", "♬", "𝄞", "♭", "♮", "♯", "𝄡", "𝄢", "𝄪", "𝄫"];
+            var elementGroup = [];
+            // 定义元素类
+            class Element {
+                // 构造函数
+                constructor() {
+                    num = Math.floor(Math.random() * characters.length);
+                    this.character = characters[num];
+                    this.lifeSpan = 120;
+                    this.initialStyles = {
+                        position: "fixed",
+                        top: "0",
+                        display: "block",
+                        pointerEvents: "none",
+                        "z-index": "99999",
+                        fontSize: "40px",
+                        "will-change": "transform",
+                        color: "#000000"
+                    };
+                    // 初始化
+                    this.init = function (x, y, color) {
+                        this.velocity = { x: (Math.random() < .5 ? -1 : 1) * (Math.random() / 2), y: 1 };
+                        this.position = { x: x - 10, y: y - 20 };
+                        this.initialStyles.color = color;
+                        this.element = document.createElement("span");
+                        this.element.innerHTML = this.character;
+                        ApplyStyle(this.element, this.initialStyles);
+                        this.update();
+                        document.body.appendChild(this.element);
+                    };
+                    // 更新
+                    this.update = function () {
+                        // 移动、缩放
+                        this.position.x += this.velocity.x;
+                        this.position.y += this.velocity.y;
+                        this.lifeSpan--;
+                        this.element.style.transform = "translate3d(" + this.position.x + "px," + this.position.y + "px,0) scale(" + this.lifeSpan / 120 + ")";
+                    };
+                    // 销毁
+                    this.die = function () {
+                        this.element.parentNode.removeChild(this.element);
+                    };
+                }
+            }
+
+            AddListener();
+            //循环
+            setInterval(
+                function () {
+                    Rander();
+                },
+                1000 / 60);
+            //添加事件监听器
+            function AddListener() {
+                //当前事件对象会作为第一个参数传入函数
+                document.addEventListener("mousemove", onMouseMove);
+                document.addEventListener("touchmove", Touch);
+                document.addEventListener("touchstart", Touch);
+            }
+            // 逐个渲染
+            function Rander() {
+                for (var i = 0; i < elementGroup.length; i++) {
+                    elementGroup[i].update();
+                    if (elementGroup[i].lifeSpan < 0) {
+                        elementGroup[i].die();
+                        elementGroup.splice(i, 1);
+                    }
+                }
+            }
+
+            //鼠标移动事件函数
+            function onMouseMove(t) {
+                num = Math.floor(Math.random() * colors.length);
+                CreateElement(t.clientX, t.clientY, colors[num]);
+            }
+
+            //添加元素
+            function CreateElement(x, y, color) {
+                var e = new Element;
+                e.init(x, y, color);
+                elementGroup.push(e);
+            }
+
+            //调整元素属性
+            function ApplyStyle(element, style) {
+                for (var i in style) {
+                    element.style[i] = style[i];
+                }
+            }
+
+            //触摸事件函数
+            function Touch(t) {
+                if (t.touches.length > 0) {
+                    for (var i = 0; i < t.touches.length; i++) {
+                        num = Math.floor(Math.random() * r.length);
+                        s(t.touches[i].clientX, t.touches[i].clientY, r[num]);
+                    }
+                }
+            }
+        })();
+    </script>
+</body>
+
+</html>
